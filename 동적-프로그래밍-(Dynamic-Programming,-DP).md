@@ -229,3 +229,13 @@ print("Maximum Obtainable Value is", rodCutting(prices, n))
 ```
 Maximum Obtainable Value is 8
 ```
+
+# Optimal Substructure
+
+# Memoization
+
+# Tabulation
+
+# State Transition
+
+# Choice Diagram
