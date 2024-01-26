@@ -82,6 +82,8 @@ print(dijkstra(graph, "A"))
 * `lcs` 함수는 두 문자열 X와 Y를 인자로 받고, 2차원 배열 L을 사용하여 두 문자열의 각 부분에 대한 LCS 길이를 계산
 * 문자가 일치하면 이전 문자까지의 LCS 길이에 1을 더하고, 일치하지 않으면 이전 상태의 최대 LCS 길이를 선택합니다.
 
+#### 예시 코드
+
 ```
 def lcs(X, Y):
     m = len(X)
@@ -106,7 +108,49 @@ Y = "GXTXAYB"
 print("Length of LCS is", lcs(X, Y))
 ```
 
-### Matrix Chain Multiplication
+#### 실행 결과
+
+```
+No match at X[0] and Y[0]: L[1][1] is 0
+No match at X[0] and Y[1]: L[1][2] is 0
+No match at X[0] and Y[2]: L[1][3] is 0
+Match found at X[0] and Y[3]: 'A', L[1][4] updated to 1
+No match at X[0] and Y[4]: L[1][5] is 1
+Match found at X[1] and Y[0]: 'B', L[2][1] updated to 1
+No match at X[1] and Y[1]: L[2][2] is 1
+No match at X[1] and Y[2]: L[2][3] is 1
+No match at X[1] and Y[3]: L[2][4] is 1
+Match found at X[1] and Y[4]: 'B', L[2][5] updated to 2
+No match at X[2] and Y[0]: L[3][1] is 1
+No match at X[2] and Y[1]: L[3][2] is 1
+Match found at X[2] and Y[2]: 'C', L[3][3] updated to 2
+No match at X[2] and Y[3]: L[3][4] is 2
+No match at X[2] and Y[4]: L[3][5] is 2
+Match found at X[3] and Y[0]: 'B', L[4][1] updated to 1
+No match at X[3] and Y[1]: L[4][2] is 1
+No match at X[3] and Y[2]: L[4][3] is 2
+No match at X[3] and Y[3]: L[4][4] is 2
+Match found at X[3] and Y[4]: 'B', L[4][5] updated to 3
+No match at X[4] and Y[0]: L[5][1] is 1
+Match found at X[4] and Y[1]: 'D', L[5][2] updated to 2
+No match at X[4] and Y[2]: L[5][3] is 2
+No match at X[4] and Y[3]: L[5][4] is 2
+No match at X[4] and Y[4]: L[5][5] is 3
+No match at X[5] and Y[0]: L[6][1] is 1
+No match at X[5] and Y[1]: L[6][2] is 2
+No match at X[5] and Y[2]: L[6][3] is 2
+Match found at X[5] and Y[3]: 'A', L[6][4] updated to 3
+No match at X[5] and Y[4]: L[6][5] is 3
+Match found at X[6] and Y[0]: 'B', L[7][1] updated to 1
+No match at X[6] and Y[1]: L[7][2] is 2
+No match at X[6] and Y[2]: L[7][3] is 2
+No match at X[6] and Y[3]: L[7][4] is 3
+Match found at X[6] and Y[4]: 'B', L[7][5] updated to 4
+Length of LCS is 4
+
+```
+
+### Matrix Chain Multiplication (행렬 연쇄 곱셈 문제, 행렬 곱셈 순서 결정 문제)
 
 * 여러 행렬들을 곱할 때 발생하는 곱셈 연산의 횟수를 최소화하는 방법을 찾는 문제이며 행렬의 크기와 곱셈 순서를 고려하여 최적의 순서를 찾는 것이 핵심
 * 주어진 행렬들의 순서가 고정되어 있을 때, 행렬을 곱하는 순서를 어떻게 정하느냐에 따라 필요한 연산의 수가 크게 달라짐
@@ -115,16 +159,16 @@ print("Length of LCS is", lcs(X, Y))
 #### 예시 코드
 
 ```
-# Matrix Ai의 크기는 p[i-1] x p[i]이다.
+# Matrix Ai의 크기는 p[i-1] x p[i]
 def MatrixChainOrder(p, n):
-    # m[i][j]는 Ai부터 Aj까지 최소 곱셈 회수를 저장한다.
+    # m[i][j]는 Ai부터 Aj까지 최소 곱셈 회수를 저장
     m = [[0 for x in range(n)] for x in range(n)]
 
-    # 행렬이 하나만 있을 때는 곱셈이 필요 없으므로 m[i][i]는 0이다.
+    # 행렬이 하나만 있을 때는 곱셈이 필요 없으므로 m[i][i]는 0
     for i in range(1, n):
         m[i][i] = 0
 
-    # L은 행렬 곱셈의 체인 길이.
+    # L은 행렬 곱셈의 체인 길이
     for L in range(2, n):
         for i in range(1, n - L + 1):
             j = i + L - 1
@@ -151,7 +195,7 @@ print("Minimum number of multiplications is", MatrixChainOrder(arr, size))
 Minimum number of multiplications is 18
 ```
 
-### Longest Increasing Subsequence (LIS)
+### Longest Increasing Subsequence (최장 증가 부분 수열, LIS)
 
 * 주어진 숫자의 시퀀스에서 가장 긴 증가하는 부분 순열을 찾는 문제이며 각 단계에서 현재 원소를 포함하는 가장 긴 증가하는 부분 순열의 길이를 계산하여 해결
 * 이 순열은 연속적이지 않아도 되며, 오직 순서만 유지하면 됨
@@ -182,3 +226,11 @@ print("Length of LIS is", lis(arr))
 ```
 Length of LIS is 6
 ```
+
+#### LCS와 LIS의 차이
+
+* LCS는 "최장 **공통** 부분 수열"로, 두 문자열이 주어졌을 때 두 문자열 모두에 존재하는 가장 긴 부분 문자열을 찾는 문제
+    * 예를 들어, "ABCD"와 "AEBD"의 LCS는 "ABD"
+* LIS는 "최장 **증가** 부분 수열"로, 주어진 숫자 시퀀스에서 가장 긴 증가하는 부분 순열을 찾는 문제로, 이 순열은 연속적일 필요는 없으며 순서만 유지하면 됨
+    * 예를 들어, [10, 22, 9, 33, 21, 50, 41, 60, 80]의 LIS는 [10, 22, 33, 50, 60, 80]
+* LCS는 두 시퀀스 간의 관계를 찾는 반면, LIS는 단일 시퀀스 내의 증가하는 패턴을 찾음
