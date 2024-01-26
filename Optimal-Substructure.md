@@ -4,13 +4,31 @@
 
 ### 피보나치 수열
 
+* 피보나치 수열에서 각 수는 이전 두 수의 합이므로, `fibonacci(n-1) + fibonacci(n-2)`를 통해 계산
+* `fibonacci(n-1)`과 `fibonacci(n-2)`는 각각 n-1번째와 n-2번째 피보나치 수를 계산하는 하위 문제들
+* 이들의 해결책을 조합하여 전체 문제의 해결책을 구하는 Optimal Substructure를 보여줌
+
+```
+def fibonacci(n):
+    if n <= 1:
+        return n
+    else:
+        return fibonacci(n - 1) + fibonacci(n - 2)
+
+
+# 예제: 10번째 피보나치 수를 계산
+print(fibonacci(10))
 ```
 
+### 출력 결과
+
+```
+55
 ```
 
 ### 최단 경로
 
-* Optimal Substructure의 개념이 강조되는 Python 코드 예제로 Dijkstra 알고리즘을 사용할 수 있음
+* 최단 경로를 구하는 문제는 Optimal Substructure의 개념이 강조되며 예시로 Dijkstra 알고리즘을 사용할 수 있음
 * 이 알고리즘은 그래프 내의 한 점에서 다른 모든 점까지의 최단 경로 문제를 해결
 * 현재 정점에서 이웃하는 정점까지의 최단 경로를 계속 업데이트하는 과정에서 Optimal Substructure이 드러남
 
@@ -56,8 +74,32 @@ print(dijkstra(graph, "A"))
 
 ### 최장 공통 부분 수열 (LCS)
 
-```
+* 두 문자열의 공통 부분 수열 중 가장 긴 것을 찾는 문제로, 작은 부분 문제들의 해결책을 결합하여 전체 문제를 해결
+* `lcs` 함수는 두 문자열 X와 Y를 인자로 받고, 2차원 배열 L을 사용하여 두 문자열의 각 부분에 대한 LCS 길이를 계산
+* 문자가 일치하면 이전 문자까지의 LCS 길이에 1을 더하고, 일치하지 않으면 이전 상태의 최대 LCS 길이를 선택합니다.
 
+```
+def lcs(X, Y):
+    m = len(X)
+    n = len(Y)
+    L = [[0 for x in range(n + 1)] for x in range(m + 1)]
+
+    for i in range(m + 1):
+        for j in range(n + 1):
+            if i == 0 or j == 0:
+                L[i][j] = 0
+            elif X[i - 1] == Y[j - 1]:
+                L[i][j] = L[i - 1][j - 1] + 1
+            else:
+                L[i][j] = max(L[i - 1][j], L[i][j - 1])
+
+    return L[m][n]
+
+
+# 예제
+X = "AGGTAB"
+Y = "GXTXAYB"
+print("Length of LCS is", lcs(X, Y))
 ```
 
 ### Matrix Chain Multiplication
