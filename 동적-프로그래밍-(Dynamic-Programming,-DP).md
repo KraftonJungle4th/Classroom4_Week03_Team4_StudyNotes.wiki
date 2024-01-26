@@ -16,46 +16,22 @@
 * 문제가 겹치는 하위 문제들로 나누어질 수 있는지 확인
 * 이는 다이나믹 프로그래밍의 핵심 요소로, 같은 작은 문제들이 반복적으로 해결되어야 함
 
-2. **Optimal Substructure(최적 부분 구조)**
+2. **[Optimal Substructure](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/Optimal-Substructure)(최적 부분 구조)(https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/Optimal-Substructure)**
 
 * 큰 문제의 최적 해결책이 그 문제의 하위 문제들의 최적 해결책으로부터 구성될 수 있어야 함
 
-3. **Memoization(메모이제이션, Top-Down Approach)**
+3. **[Memoization](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/Memoization)(메모이제이션, Top-Down Approach)**
 
 * 이미 계산된 하위 문제의 결과를 저장하고 재사용하는 기법. 재귀적 구조로 구현 가능
 
-4. **Tabulation(테이블화, Bottom-Up Approach)**
+4. **[Tabulation](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/Tabulation)(테이블화, Bottom-Up Approach)**
 
 * 하위 문제를 순차적으로 해결하고, 그 결과를 테이블에 저장하는 방식. 보통 반복문을 사용하여 구현
 
-5. **State Transition(상태 전이)**
+5. **[State Transition](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/State-Transition)(상태 전이)**
 
 * 문제를 해결하기 위해 상태를 어떻게 정의하고 전환할 것인지 결정
 
-6. **Choice Diagram(선택 다이어그램)**
+6. **[Choice Diagram](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/Choice-Diagram)(선택 다이어그램)**
 
 * 각 단계에서 가능한 선택들과 그 결과를 시각적으로 나타내는 다이어그램을 작성하여 문제 분석
-
-# Memoization
-
-```
-
-```
-
-# Tabulation
-
-```
-
-```
-
-# State Transition
-
-```
-
-```
-
-# Choice Diagram
-
-```
-
-```
