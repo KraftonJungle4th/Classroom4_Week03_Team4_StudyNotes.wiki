@@ -16,7 +16,7 @@
 * 문제가 겹치는 하위 문제들로 나누어질 수 있는지 확인
 * 이는 다이나믹 프로그래밍의 핵심 요소로, 같은 작은 문제들이 반복적으로 해결되어야 함
 
-2. **[Optimal Substructure](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/Optimal-Substructure)(최적 부분 구조)(https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/Optimal-Substructure)**
+2. **[Optimal Substructure](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/Optimal-Substructure)(최적 부분 구조)**
 
 * 큰 문제의 최적 해결책이 그 문제의 하위 문제들의 최적 해결책으로부터 구성될 수 있어야 함
 
