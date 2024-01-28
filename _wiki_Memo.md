@@ -6,3 +6,5 @@ sys.stdin.readline : prompt message를 인수로 받지 않는다. 개행문자�
 <img width="504" alt="image" src="https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/assets/79294133/4cf336a6-d4a9-481f-9b92-1e97112ee969">
 
 https://fubabaz.tistory.com/38
+
+??? 제목앞에 _붙이면 페이지가 사라짐
