@@ -22,4 +22,5 @@ https://paris-in-the-rain.tistory.com/72
 ## feedback
 - for문 줄이는 쪽으로 코드짜기
 - 주석 달기
-- time() 함수로 시간 체크가
+- time() 함수로 시간 체크가능
+https://blockdmask.tistory.com/549
