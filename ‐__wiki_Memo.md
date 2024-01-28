@@ -18,3 +18,8 @@ https://fubabaz.tistory.com/38
 
 ## 백준의 다양한 입출력 관리하는 법
 https://paris-in-the-rain.tistory.com/72
+
+## feedback
+- for문 줄이는 쪽으로 코드짜기
+- 주석 달기
+- time() 함수로 시간 체크가
