@@ -4,3 +4,5 @@ Python3에서 input() : 이 내장함수는 parameter로 promt message를 받을
 sys.stdin.readline : prompt message를 인수로 받지 않는다. 개행문자를 포함한다.
 
 <img width="504" alt="image" src="https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/assets/79294133/4cf336a6-d4a9-481f-9b92-1e97112ee969">
+
+https://fubabaz.tistory.com/38
