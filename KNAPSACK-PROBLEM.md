@@ -1,5 +1,3 @@
-# KNAPSACK PROBLEM
-
 ## 정의
 ---
 조합 최적화 문제.
