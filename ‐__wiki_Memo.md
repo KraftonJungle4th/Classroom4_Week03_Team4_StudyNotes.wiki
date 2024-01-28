@@ -15,3 +15,6 @@ sys.stdin.readline
 https://fubabaz.tistory.com/38
 
 ??? 제목앞에 _붙이면 페이지가 사라짐
+
+## 백준의 다양한 입출력 관리하는 법
+https://paris-in-the-rain.tistory.com/72
