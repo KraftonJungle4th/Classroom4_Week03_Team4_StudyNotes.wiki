@@ -16,7 +16,7 @@
 # 3.8 배열의 할당과 접근
 
 * [연습문제 3.36](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C-3.36)
-* [연습문제 3.37]((https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C-3.37)
+* [연습문제 3.37](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C-3.37)
 * [연습문제 3.38](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C-3.38)
 * [연습문제 3.39](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C-3.39)
 * [연습문제 3.40](https://github.com/KraftonJungle4th/Classroom4_Week03_Team4_StudyNotes/wiki/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C-3.40)
